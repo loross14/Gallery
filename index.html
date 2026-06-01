@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Gallery — Logan Christopher Ross</title>
+  <meta name="description" content="Generative figures, typographic registers, and movement drawings by Logan Christopher Ross." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hero">
+    <nav class="topbar">
+      <span class="mark">✦</span>
+      <ul class="nav-links" id="navLinks"></ul>
+    </nav>
+    <div class="hero-inner">
+      <p class="kicker">An exhibition</p>
+      <h1 class="hero-title">The&nbsp;Gallery</h1>
+      <p class="hero-sub">
+        Pictures the mathematics drew, words set in type, and movement reduced to a single line —
+        the art of <strong>Logan&nbsp;Christopher&nbsp;Ross</strong>.
+      </p>
+      <a class="scroll-cue" href="#room137" aria-label="Begin">
+        <span>Begin</span>
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-foot">
+    <p>Every image here was generated, set, or drawn by Logan Christopher Ross.</p>
+    <p class="muted">Take your time. Click anything to see it whole.</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+    <figure class="lb-figure">
+      <img id="lbImg" alt="" />
+      <figcaption class="lb-cap">
+        <span class="lb-title" id="lbTitle"></span>
+        <span class="lb-text" id="lbText"></span>
+        <span class="lb-coll" id="lbColl"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
